@@ -11,6 +11,8 @@ const tools = [
     { name: 'Node JS', image: '/tools/node.png', url: 'https://nodejs.org/en' },
     { name: 'React Native', image: '/tools/react.png', url: 'https://react.dev/' },
     { name: 'Vue JS', image: '/tools/vue.png', url: 'https://vuejs.org/' },
+    { name: 'Docker', image: '/tools/docker.png', url: 'https://www.docker.com/' },
+    { name: 'Linux Server', image: '/tools/linux.png', url: 'https://www.linux.org/' },
     { name: 'MySQL', image: '/tools/mysql.png', url: 'https://www.mysql.com/' },
     { name: 'Affinity', image: '/tools/affinity.png', url: 'https://www.affinity.studio/id_id' },
     { name: 'Bootstrap', image: '/tools/bootstrap.png', url: 'https://getbootstrap.com/' },

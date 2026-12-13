@@ -40,7 +40,7 @@ const imagesMobile = [
   "/showcase/connexa.png",
   "/showcase/luxora.png",
   "/showcase/sparky2.png",
-  "/showcase/academia.png",
+  "/showcase/academiaPreview.png",
   "/showcase/courtside.png",
 ]
 
@@ -122,7 +122,7 @@ const greeting = computed(() => {
             <h1>Learn more about me</h1>
             <p class="text-gray-500 text-sm">
               {{greeting}}<br> 
-              I'm Rizqy, an experienced front-end developer
+              I'm Rizqy, an experienced Full-Stack developer
             </p>
           </div>
           <div class="relative w-1/2 flex items-end justify-center pt-2">

@@ -59,7 +59,7 @@ const greeting = computed(() => {
                     <div class="flex flex-col items-center md:items-start gap-1 justify-center">
                         <p>{{greeting}}</p>
                         <p class="text-2xl md:text-4xl font-semibold text-center md:text-start">
-                            I'm Rizqy, Binusian that <br> learning through real projects
+                            I'm Rizqy, building things <br> that work, scale, and make a difference
                         </p>
                     </div>
                 </div>
@@ -125,7 +125,7 @@ const greeting = computed(() => {
                     <!-- 🔹 LEFT (DESKTOP ONLY) -->
                     <div class="hidden md:block text-right pr-20 gap-2">
                         <h3 class="font-semibold leading-tight">Graphic Designer</h3>
-                        <p class="text-sm text-gray-700">(Freelance)</p>
+                        <p class="text-sm text-gray-700">(Fiverr)</p>
                         <p class="text-sm text-gray-500 mt-2">2019 - 2022</p>
                     </div>
 
@@ -168,7 +168,7 @@ const greeting = computed(() => {
                     <!-- 🔹 LEFT (DESKTOP ONLY) -->
                     <div class="hidden md:block text-right pr-20 gap-2">
                         <h3 class="font-semibold leading-tight">UI/UX Designer</h3>
-                        <p class="text-sm text-gray-700">(Freelance)</p>
+                        <p class="text-sm text-gray-700">(Fiverr)</p>
                         <p class="text-sm text-gray-500 mt-2">2022 - 2024</p>
                     </div>
 
@@ -248,7 +248,7 @@ const greeting = computed(() => {
                     <!-- 🔹 LEFT (DESKTOP ONLY) -->
                     <div class="hidden md:block text-right pr-20 gap-2">
                         <h3 class="font-semibold leading-tight">First Paid Project</h3>
-                        <p class="text-sm text-gray-700">(Freelance)</p>
+                        <p class="text-sm text-gray-700">(CV Kilau Konstruksi)</p>
                         <p class="text-sm text-gray-500 mt-2">Feb 2025</p>
                     </div>
 
@@ -284,13 +284,13 @@ const greeting = computed(() => {
                     </div>
 
                 </div>
-                <div class="grid items-start grid-cols-[auto_1fr] md:grid-cols-[1fr_auto_2fr] md:ms-0 ms-5">
+                <div class="grid mb-[100px] items-start grid-cols-[auto_1fr] md:grid-cols-[1fr_auto_2fr] md:ms-0 ms-5">
 
                     <!-- 🔹 LEFT (DESKTOP ONLY) -->
                     <div class="hidden md:block text-right pr-20 gap-2">
                         <h3 class="font-semibold leading-tight">Joined Humanitarian <br> Community</h3>
-                        <p class="text-sm text-gray-700">(Volunteer)</p>
-                        <p class="text-sm text-gray-500 mt-2">2025 - Present</p>
+                        <p class="text-sm text-gray-700">(Bagi Dunia)</p>
+                        <p class="text-sm text-gray-500 mt-2">2025 - Jul 2026</p>
                     </div>
 
                     <!-- 🔹 DOT -->
@@ -325,7 +325,46 @@ const greeting = computed(() => {
                     </div>
 
                 </div>
+                <div class="grid mt-8 items-start grid-cols-[auto_1fr] md:grid-cols-[1fr_auto_2fr] md:ms-0 ms-5">
 
+                    <!-- 🔹 LEFT (DESKTOP ONLY) -->
+                    <div class="hidden md:block text-right pr-20 gap-2">
+                        <h3 class="font-semibold leading-tight">Full-Stack Developer <br> And DevOps</h3>
+                        <p class="text-sm text-gray-700">(PT Global Indo Asets)</p>
+                        <p class="text-sm text-gray-500 mt-2">2025 - Jul 2026</p>
+                    </div>
+
+                    <!-- 🔹 DOT -->
+                    <div class="relative flex justify-center">
+                        <div class="w-4 h-4"></div>
+                    </div>
+
+                    <!-- 🔹 RIGHT (ALL DEVICES) -->
+                    <div class="pl-6 md:pl-10">
+
+                        <!-- MOBILE -->
+                        <div class="md:hidden">
+                            <h3 class="font-semibold leading-tight">Joined Humanitarian <br> Community</h3>
+                            <p class="text-sm text-gray-700">(Volunteer)</p>
+                            <p class="text-sm text-gray-500 mt-2">2025 - Present</p>
+                            <p class="text-sm text-gray-600">
+                                Contributing as a core team member in a social and humanitarian organization, 
+                                participating in community-driven initiatives and collaborative projects aimed 
+                                at creating positive impact.
+                            </p>
+                        </div>
+
+                        <!-- DESKTOP -->
+                        <div class="hidden md:block">
+                            <p class="text-sm text-gray-600 max-w-md">
+                                Developed enterprise web platforms and payment integrations while managing VPS infrastructure, production deployments, and CI/CD automation using Docker and GitHub Actions. Improved system architecture and collaborated with enterprise stakeholders, including Pertamina Retail and BRIN, to deliver business-driven technology solutions.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+                
             </div>
         </div>
 
